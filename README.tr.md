@@ -1,4 +1,4 @@
-# fusion-mcp-parametrik
+# fusion-kickstarter
 
 Donanım / CAD projeleri için Claude skill'i: proje başlangıcından Fusion 360 parametrik revizyona ve STEP çıktısına tek iş akışı.
 
@@ -17,11 +17,11 @@ Mod B, Mod A'nın kurduğu yapıya yazar (`mechanical/cad/<model>.md`, `mechanic
 - `git` (opsiyonel `git lfs`)
 
 ## Kurulum
-**Claude uygulaması:** [Releases](../../releases)'tan `fusion-mcp-parametrik.zip` indir → Ayarlar → Capabilities → Skills → Yükle.
+**Claude uygulaması:** [Releases](../../releases)'tan `fusion-kickstarter.zip` indir → Ayarlar → Capabilities → Skills → Yükle.
 
 **Claude Code:**
 ```bash
-git clone https://github.com/kalkanozgur/fusion-mcp-parametrik ~/.claude/skills/fusion-mcp-parametrik
+git clone https://github.com/kalkanozgur/fusion-kickstarter ~/.claude/skills/fusion-kickstarter
 ```
 
 ## İlk çalıştırma

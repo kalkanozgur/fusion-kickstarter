@@ -128,7 +128,7 @@ Seçilen modüllere göre ilgili bölümleri ekle, gerisini çıkar.
 - Akım/gerilim hesapları docs/calculations.md'de formül + değerle.
 
 ## Mekanik / 3D baskı
-- Fusion parametreleri adlandırılmış, İngilizce snake_case (ör. wall_t, clr_fit); sabit sayı yok. Fusion çalışma kuralları: fusion-mcp-parametrik skill'i, Mod B.
+- Fusion parametreleri adlandırılmış, İngilizce snake_case (ör. wall_t, clr_fit); sabit sayı yok. Fusion çalışma kuralları: fusion-kickstarter skill'i, Mod B.
 - Model başına doküman: mechanical/cad/<model>.md (parametre tablosu, timeline grupları, doğrulama, revizyonlar).
 - STEP adı: <slug>_<parca>_rNN.step → mechanical/export/step/.
 - Baskı ayarı değişirse print/profiles altına profil + not (malzeme, nozzle, katman, sıcaklık).

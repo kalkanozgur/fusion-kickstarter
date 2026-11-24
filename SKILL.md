@@ -1,9 +1,9 @@
 ---
-name: fusion-mcp-parametrik
+name: fusion-kickstarter
 description: Donanım/CAD projesini baştan sona yönetir — yeni proje iskeleti (README EN+TR, CLAUDE.md, HANDOFF, devlog, ADR, git) ve Fusion 360 MCP ile parametrik model revizyonu, doğrulama, STEP çıktısı. Yeni proje başlatırken veya Fusion modeli üzerinde çalışırken kullan.
 ---
 
-# Fusion MCP Parametrik — proje + model iş akışı
+# Fusion Kickstarter — proje + model iş akışı
 
 İki mod, tek proje yapısı. Mod A'nın kurduğu klasörler, Mod B'nin çıktılarının nereye gideceğini belirler.
 

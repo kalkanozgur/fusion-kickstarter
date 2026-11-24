@@ -1,4 +1,4 @@
-# fusion-mcp-parametrik
+# fusion-kickstarter
 
 A Claude skill for hardware / CAD projects: one workflow from project kickoff to parametric Fusion 360 revisions and STEP export.
 
@@ -17,11 +17,11 @@ Mode B writes into the structure Mode A creates (`mechanical/cad/<model>.md`, `m
 - `git` (optional `git lfs`)
 
 ## Install
-**Claude app:** download `fusion-mcp-parametrik.zip` from [Releases](../../releases) → Settings → Capabilities → Skills → Upload.
+**Claude app:** download `fusion-kickstarter.zip` from [Releases](../../releases) → Settings → Capabilities → Skills → Upload.
 
 **Claude Code:**
 ```bash
-git clone https://github.com/kalkanozgur/fusion-mcp-parametrik ~/.claude/skills/fusion-mcp-parametrik
+git clone https://github.com/kalkanozgur/fusion-kickstarter ~/.claude/skills/fusion-kickstarter
 ```
 
 ## First run
