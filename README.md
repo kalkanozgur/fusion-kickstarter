@@ -42,3 +42,6 @@ references/fusion-calisma.md  # Mode B rules
 references/oturum-logu.md     # optional session log
 scripts/                      # Fusion script library (INDEX.md + genel/)
 ```
+
+## License
+MIT, see [LICENSE](LICENSE).

@@ -42,3 +42,6 @@ references/fusion-calisma.md  # Mod B kuralları
 references/oturum-logu.md     # opsiyonel oturum logu
 scripts/                      # Fusion script kütüphanesi (INDEX.md + genel/)
 ```
+
+## Lisans
+MIT, bkz. [LICENSE](LICENSE).
