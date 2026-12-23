@@ -1,0 +1,49 @@
+# Her PR ve main push'unda: skill başlığı, Fusion script'leri ve dosyalar arası bağlantılar.
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Skill ve script dizini
+        shell: python
+        run: |
+          import json, pathlib, re, sys
+          errors = []
+          text = pathlib.Path("SKILL.md").read_text(encoding="utf-8")
+          head = re.match(r"---\n(.*?)\n---\n", text, re.S)
+          for key in ("name", "description"):
+              if not head or not re.search(rf"^{key}: \S", head[1], re.M):
+                  errors.append(f"SKILL.md: {key} missing")
+          for path in re.findall(r"`(references/[\w-]+\.md)`", text):
+              if not pathlib.Path(path).exists():
+                  errors.append(f"SKILL.md: {path} not found")
+          index = pathlib.Path("scripts/INDEX.md").read_text(encoding="utf-8")
+          for file in pathlib.Path("scripts").rglob("*.py"):
+              if file.name not in index:
+                  errors.append(f"{file}: not listed in INDEX.md")
+              compile(file.read_text(encoding="utf-8"), str(file), "exec")
+          print("\n".join(errors) or "ok")
+          sys.exit(bool(errors))
+      - uses: astral-sh/ruff-action@v4.1.0
+        with:
+          args: check --select E9,F63,F7,F82
+      - name: Dosyalar arası bağlantılar
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --offline --no-progress --exclude 'releases$' './**/*.md'
